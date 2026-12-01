@@ -21,7 +21,7 @@
 
 <tr>
 <td align="center" width="80">
-<img src="./assets/AWS-CBs.png" alt="AWS Builder" width="70" height="70" />
+<img src="./assets/asbg-hcmute.png" alt="AWS Builder" width="64" height="64" />
 </td>
 <td align="left">
 <h4>Core Team — <b>AWS Student Builder Group HCMUTE</b></h4>
@@ -30,7 +30,7 @@
 
 <tr>
 <td align="center" width="80">
-<img src="./assets/RTIC2.jpeg" alt="RTIC" width="60" height="60"" />
+<img src="./assets/RTIC2.jpeg" alt="RTIC" width="64" height="64"" />
 </td>
 <td align="left">
 <h4>Member — <b>HCMUTE Research on Technology and Innovation Club</b></h4>
